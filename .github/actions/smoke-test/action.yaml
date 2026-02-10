@@ -1,0 +1,16 @@
+name: 'Smoke Test Template'
+description: 'Build and test a devcontainer template'
+inputs:
+  template:
+    description: 'Template name to test'
+    required: true
+runs:
+  using: 'composite'
+  steps:
+    - name: Build template
+      shell: bash
+      run: ./.github/actions/smoke-test/build.sh "${{ inputs.template }}"
+
+    - name: Test template
+      shell: bash
+      run: test/${{ inputs.template }}/test.sh

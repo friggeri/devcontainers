@@ -1,0 +1,13 @@
+{
+  "id": "toolbox",
+  "version": "1.0.0",
+  "name": "Toolbox - Agentic Coding Environment",
+  "description": "Development environment with tmux, Claude Code, Copilot CLI, and essential tools for agentic coding",
+  "documentationURL": "https://github.com/friggeri/devcontainers",
+  "licenseURL": "https://github.com/friggeri/devcontainers/blob/main/LICENSE",
+  "options": {},
+  "platforms": [
+    "linux/amd64",
+    "linux/arm64"
+  ]
+}

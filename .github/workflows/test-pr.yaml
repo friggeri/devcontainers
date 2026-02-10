@@ -1,0 +1,14 @@
+name: "Test Templates on PR"
+on:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Smoke test
+        uses: ./.github/actions/smoke-test
+        with:
+          template: "toolbox"
